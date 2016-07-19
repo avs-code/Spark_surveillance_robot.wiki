@@ -9,3 +9,9 @@ The Motor Shield is based on the L298 , which is a dual full-bridge driver desig
 * Free running stop and brake function.
 
 [ arduino_MotorShield_Rev3-schematic.pdf ](  https://github.com/arv187/Spark_surveillance_robot/blob/master/arduino_MotorShield_Rev3-schematic.pdf  )
+
+##  Ultrasonic Sensor Module HC-SR04 Distance Measuring Sensor for arduino SR04
+![](http://i.ebayimg.com/images/g/D2wAAOSwGtNXiITk/s-l1600.jpg)
+
+## UNO R3 ATmega328P CH340 Mini USB Board for Compatible-Arduino
+![](http://i.ebayimg.com/images/g/QKMAAOSwdpxUU0UP/s-l1600.jpg)
