@@ -1,2 +1,2 @@
 # Hardware
-[ arduino_MotorShield_Rev3-schematic.pdf ](  Spark_surveillance_robot/arduino_MotorShield_Rev3-schematic.pdf  )
+[ arduino_MotorShield_Rev3-schematic.pdf ](  https://github.com/arv187/Spark_surveillance_robot/blob/master/arduino_MotorShield_Rev3-schematic.pdf  )
