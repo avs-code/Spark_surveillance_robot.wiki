@@ -33,6 +33,10 @@ a signal back, through the IO output a high electrical level, high electrical le
 
 ## UNO R3 ATmega328P CH340 Mini USB Board for Compatible-Arduino
 ![](http://i.ebayimg.com/images/g/QKMAAOSwdpxUU0UP/s-l1600.jpg)
+[Guide Installing CH340 Driver](http://www.instructables.com/id/How-to-fix-bad-Chinese-Arduino-clones/)
+Interesting Blog post about driver CH340. [URL Blog](https://dancetale.wordpress.com/tag/arduino-chinese-nhduino-uno-r3-sainsmart-drivers-ch340/) 
+[Driver.zip](https://github.com/arv187/Spark_surveillance_robot/blob/master/CH341SER(1).zip)
+[Driver page](http://www.wch.cn/download/CH341SER_EXE.html)
 
 ##  Tamiya Double Gear Box 4-Speed 70168 NIB
 ![](https://a.pololu-files.com/picture/0J256.1200.jpg)
