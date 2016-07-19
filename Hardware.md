@@ -6,5 +6,5 @@ The Motor Shield is based on the L298 , which is a dual full-bridge driver desig
 * Motor controller L298P, Drives 2 DC motors or 1 stepper motor
 * Max current 2A per channel or 4A max (with external power supply)
 * Current sensing 1.65V/A
-* Free running stop and brake function
+* Free running stop and brake function.
 [ arduino_MotorShield_Rev3-schematic.pdf ](  https://github.com/arv187/Spark_surveillance_robot/blob/master/arduino_MotorShield_Rev3-schematic.pdf  )
