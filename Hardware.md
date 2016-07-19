@@ -33,6 +33,10 @@ a signal back, through the IO output a high electrical level, high electrical le
 
 ## UNO R3 ATmega328P CH340 Mini USB Board for Compatible-Arduino
 ![](http://i.ebayimg.com/images/g/QKMAAOSwdpxUU0UP/s-l1600.jpg)
+Arduino is great software an completely free to use.
+
+**If you are buying Chinese copies of the Arduino controller, consider making a donation to support the Arduino software.** Here is a link. [Donate](https://www.arduino.cc/en/Main/Donate)
+
 [Guide Installing CH340 Driver](http://www.instructables.com/id/How-to-fix-bad-Chinese-Arduino-clones/)
 * Interesting Blog post about driver CH340.[URL Blog](https://dancetale.wordpress.com/tag/arduino-chinese-nhduino-uno-r3-sainsmart-drivers-ch340/) 
 * [Driver.zip](https://github.com/arv187/Spark_surveillance_robot/blob/master/CH341SER(1).zip)
