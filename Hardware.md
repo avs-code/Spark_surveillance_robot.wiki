@@ -36,6 +36,7 @@ a signal back, through the IO output a high electrical level, high electrical le
 
 ##  Tamiya Double Gear Box 4-Speed 70168 NIB
 ![](https://a.pololu-files.com/picture/0J256.1200.jpg)
+
 Suitable for use with remote controlled robots.
 Left/right independent design means you can set different gear
 ratios for either side. This set can be assembled for 1 of 4
